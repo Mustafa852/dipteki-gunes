@@ -26,4 +26,4 @@ Yönetici izni gerekmez. Kaldırmak için Windows Ayarlar > Uygulamalar'ı kulla
 
 Windows 10 ya da 11 (64 bit), DirectX 11 destekli ekran kartı. Takılırsa Ayarlar'dan grafik kalitesini düşür.
 
-Oyun yapım aşamasında: 1. bölüm oynanabiliyor, 2. bölümün ilk kısmı açık. Tuşlar oyunda H ile açılan rehberde. Oyunda karanlık ve ani korkutma var.
+Oyun yapım aşamasında: 1. ve 2. bölüm baştan sona oynanabiliyor, 3. bölüm hazırlanıyor. Tuşlar oyunda H ile açılan rehberde. Oyunda karanlık ve ani korkutma var.
