@@ -18,8 +18,12 @@ Yönetici izni gerekmez. Kaldırmak için Windows Ayarlar > Uygulamalar'ı kulla
 - **Katılan kişi:** Kodu ana menüdeki kutuya yaz, *Katıl*'a bas.
 - Hepinizde aynı sürüm olmalı.
 
+## Güncelleme
+
+0.3.0'dan sonra oyun yeni sürümü açılışta kendi bulur, indirir ve kurar. Dünyaların yerinde kalır. 0.1.0 ya da 0.2.0 kuruluysa 0.3.0'ı bir kez elle indirip üstüne kur.
+
 ## Gerekenler
 
 Windows 10 ya da 11 (64 bit), DirectX 11 destekli ekran kartı. Takılırsa Ayarlar'dan grafik kalitesini düşür.
 
-Oyun yapım aşamasında: şu an 1. bölüm oynanabiliyor. Tuşlar oyunda H ile açılan rehberde. Oyunda karanlık ve ani korkutma var.
+Oyun yapım aşamasında: 1. bölüm oynanabiliyor, 2. bölümün ilk kısmı açık. Tuşlar oyunda H ile açılan rehberde. Oyunda karanlık ve ani korkutma var.
