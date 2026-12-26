@@ -2,11 +2,11 @@
 
 Güneş gökten düştü ve dünyanın dibine gömüldü. Tek başına ya da en çok 8 kişiyle madene in, kaz, zenginleş, kapakları aç. Kazdıkça duyulursun ve aşağıda yalnız değilsin.
 
-**[Oyunu indir (Windows)](../../releases/latest/download/DiptekiGunes-Kurulum.exe)**
+**[Oyunu indir (Windows)](../../releases/latest/download/Son-Isik.exe)**
 
 ## Kurulum
 
-1. Yukarıdaki bağlantıdan `DiptekiGunes-Kurulum.exe` dosyasını indir ve aç.
+1. Yukarıdaki bağlantıdan `Son-Isik.exe` dosyasını indir ve aç.
 2. Windows "Bilgisayarınızı korudu" uyarısı verirse *Ek bilgi*, sonra *Yine de çalıştır*'a bas. Uyarı, dosya dijital imzalı olmadığı için çıkar.
 3. Kurulumu bitir, oyunu masaüstündeki simgeden başlat.
 
